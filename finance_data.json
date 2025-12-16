@@ -1,0 +1,25 @@
+{
+  "transactions": [
+    {
+      "description": "Test1",
+      "amount": 1000.0,
+      "trans_type": "Income",
+      "category": "Salary",
+      "date": "2025-12-16T19:23:05.128085"
+    },
+    {
+      "description": "Test3",
+      "amount": 200.0,
+      "trans_type": "Expense",
+      "category": "Housing",
+      "date": "2025-12-17T19:30:31.176428"
+    },
+    {
+      "description": "Test4",
+      "amount": 200.0,
+      "trans_type": "Income",
+      "category": "Salary",
+      "date": "2025-12-16T20:30:43.388293"
+    }
+  ]
+}
